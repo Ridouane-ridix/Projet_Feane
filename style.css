@@ -1,0 +1,17 @@
+/* Styles extraits depuis index.html */
+
+/* Indicateur du slider hero */
+#s1:checked ~ div label[for="s1"],
+#s2:checked ~ div label[for="s2"],
+#s3:checked ~ div label[for="s3"] {
+  background-color: #ffbe33 !important;
+}
+
+/* Slider de témoignages */
+#Chevron-left:checked ~ div .slider-track {
+  transform: translateX(0%);
+}
+
+#Chevron-right:checked ~ div .slider-track {
+  transform: translateX(-100%);
+}

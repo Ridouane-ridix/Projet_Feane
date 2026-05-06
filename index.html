@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feane - Fast Food Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[linear-gradient(180deg,rgba(0,0,0,1)_30%,rgba(173,165,165,1)_100%)] bg-no-repeat bg-cover bg-fixed flex justify-center pt-20 text-white font-['Open_Sans'] antialiased">
+    
+    <div class="w-[90%] bg-white ">
+        
+        <div class="bg-[url('./asset/hero-bg.jpg')] bg-cover border-l border-t border-blue-500 border-r border-r-white bg-center px-20 items-center flex flex-col ">
+            <header class="container mb-10 px-6 py-6">
+                <nav class="flex items-center justify-between">
+                    <a href="#" class="text-3xl font-['Dancing_Script'] font-bold">Feane</a>
+
+                    <ul class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                        <li><a href="#" class="text-[#ffbe33]">HOME</a></li>
+                        <li><a href="#" class="hover:text-[#ffbe33] transition uppercase">Menu</a></li>
+                        <li><a href="#" class="hover:text-[#ffbe33] transition uppercase">About</a></li>
+                        <li><a href="#" class="hover:text-[#ffbe33] transition uppercase">Book Table</a></li>
+                    </ul>
+
+                    <div class="flex items-center space-x-5">
+                        <a href="#" class="hover:text-[#ffbe33] transition"><i class="fa-solid fa-user"></i></a>
+                        <a href="#" class="hover:text-[#ffbe33] transition"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <a href="#" class="hover:text-[#ffbe33] transition"><i class="fa-solid fa-magnifying-glass"></i></a>
+                        <a href="#" class="bg-[#ffbe33] hover:bg-yellow-500 text-white px-6 py-2 rounded-full font-medium transition text-sm">
+                            Order Online
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <main class="flex-1 container px-6 flex items-center">
+                <div class="relative max-w-xl">
+                    <input type="radio" name="slider" id="s1" class="peer/1 hidden" checked>
+                    <div class="hidden peer-checked/1:block ">
+                        <h1 class="text-6xl md:text-7xl font-['Dancing_Script'] font-bold mb-6 text-white">Fast Food Restaurant</h1>
+                        <p class="text-gray-300 mb-8">Doloremque, eaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde.</p>
+                        <button class="bg-[#ffbe33] text-white px-10 py-3 rounded-full">Order Now</button>
+                    </div>
+
+                    <input type="radio" name="slider" id="s2" class="peer/2 hidden">
+                    <div class="hidden peer-checked/2:block">
+                        <h1 class="text-6xl md:text-7xl font-['Dancing_Script'] font-bold mb-6 text-white">Fast Food Restaurant</h1>
+                        <p class="text-gray-300 mb-8">Doloremque, eaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde.</p>
+                        <button class="bg-[#ffbe33] text-white px-10 py-3 rounded-full">Order Now</button>
+                    </div>
+
+                    <input type="radio" name="slider" id="s3" class="peer/3 hidden">
+                    <div class="hidden peer-checked/3:block">
+                        <h1 class="text-6xl md:text-7xl font-['Dancing_Script'] font-bold mb-6 text-white">Fast Food Restaurant</h1>
+                        <p class="text-gray-300 mb-8">Doloremque, eaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde.</p>
+                        <button class="bg-[#ffbe33] text-white px-10 py-3 rounded-full">Order Now</button>
+                    </div>
+
+                    <div class="flex space-x-2 mt-12">
+                        <label for="s1" class="cursor-pointer w-3 h-3 rounded-full bg-white transition-colors"></label>
+                        <label for="s2" class="cursor-pointer w-3 h-3 rounded-full bg-white transition-colors"></label>
+                        <label for="s3" class="cursor-pointer w-3 h-3 rounded-full bg-white transition-colors"></label>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <div class="px-30">
+           <div class="flex justify-center">
+                <section class="container  px-6 py-12">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-[#222831] rounded-lg p-6 flex items-center space-x-6 border-b-4 border-[#ffbe33]">
+                                <div class="relative">
+                                    <div class="w-32 h-32 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                        <img src="./asset/o1.jpg" alt="Burger" class="w-full h-full object-cover scale-125">
+                                    </div>
+                                </div>
+                                <div class="text-white">
+                                    <h3 class="font-['Dancing_Script'] text-2xl mb-1">Tasty Thursdays</h3>
+                                    <div class="text-4xl font-bold mb-4">20% <span class="text-lg font-normal">off</span></div>
+                                    <button class="bg-[#ffbe33] text-white px-6 py-2 rounded-full flex items-center space-x-2 text-sm">
+                                        <span>Order Now</span>
+                                        <i class="fa-solid fa-cart-shopping text-xs"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="bg-[#222831] rounded-lg p-6 flex items-center space-x-6 border-b-4 border-[#ffbe33]">
+                                <div class="relative">
+                                    <div class="w-32 h-32 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                        <img src="./asset/o2.jpg" alt="Pizza" class="w-full h-full object-cover">
+                                    </div>
+                                </div>
+                                <div class="text-white">
+                                    <h3 class="font-['Dancing_Script'] text-2xl mb-1">Pizza Days</h3>
+                                    <div class="text-4xl font-bold mb-4">15% <span class="text-lg font-normal">off</span></div>
+                                    <button class="bg-[#ffbe33] text-white px-6 py-2 rounded-full flex items-center space-x-2 text-sm">
+                                        <span>Order Now</span>
+                                        <i class="fa-solid fa-cart-shopping text-xs"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                </section>
+           </div>
+            <section class="bg-white py-16">
+                <div class="flex justify-center">
+                    <div class="container px-6">
+                        <h2 class="text-4xl font-['Dancing_Script'] font-bold text-center text-[#222831] mb-8">Our Menu</h2>
+                        
+                        <div class="flex justify-center space-x-8 mb-12 overflow-x-auto pb-4">
+                            <button class="bg-[#222831] text-white px-8 py-2 rounded-full">All</button>
+                            <button class="text-[#222831] hover:text-[#ffbe33] transition">Burger</button>
+                            <button class="text-[#222831] hover:text-[#ffbe33] transition">Pizza</button>
+                            <button class="text-[#222831] hover:text-[#ffbe33] transition">Pasta</button>
+                            <button class="text-[#222831] hover:text-[#ffbe33] transition">Fries</button>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f1.png" alt="Pizza" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious Pizza</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$20</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f2.png" alt="Burger" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious Burger</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$15</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f3.png" alt="Pizza" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious Pizza</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$17</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f3.png" alt="Pizza" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious pasta</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$17</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f5.png" alt="French Fries" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">French Fries</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$10</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-500 transition">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f6.png" alt="Delicious Pizza" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious Pizza</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$15</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-500 transition">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f7.png" alt="Tasty Burger" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Tasty Burger</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$12</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-500 transition">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f8.png" alt="Tasty Burger" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Tasty Burger</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$14</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-500 transition">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-[#222831] rounded-3xl overflow-hidden text-white group">
+                                <div class="bg-[#f1f2f3] p-10 flex justify-center items-center rounded-bl-[60px]">
+                                    <img src="./asset/f9.png" alt="Delicious Pasta" class="w-40 h-40 object-contain group-hover:scale-110 transition duration-300">
+                                </div>
+                                <div class="p-6">
+                                    <h4 class="text-xl font-bold mb-3">Delicious Pasta</h4>
+                                    <p class="text-gray-400 text-sm mb-4">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-lg font-semibold">$10</span>
+                                        <button class="bg-[#ffbe33] w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-500 transition">
+                                            <i class="fa-solid fa-cart-shopping text-sm"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-center mt-16">
+                            <button class="bg-[#ffbe33] hover:bg-yellow-500 text-white px-12 py-3 rounded-full font-semibold transition duration-300">
+                                View More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="bg-[#222831] flex justify-center mt-10 py-20">
+                    <div class="container  px-6">
+                        <div class="flex flex-col md:flex-row items-center gap-12">
+                            <div class="md:w-1/2 flex justify-center">
+                                <img src="./asset/about-img.png" alt="We Are Feane" class="w-full max-w-md">
+                            </div>
+                            <div class="md:w-1/2 text-white">
+                                <h2 class="text-4xl font-['Dancing_Script'] font-bold mb-6">We Are Feane</h2>
+                                <p class="text-gray-300 leading-relaxed mb-8">
+                                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                </p>
+                                <button class="bg-[#ffbe33] hover:bg-yellow-500 text-white px-10 py-3 rounded-full font-semibold transition duration-300">
+                                    Read More
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-16 flex justify-center bg-white">
+                    <div class="container px-4">
+                        <h2 class="text-4xl font-bold mb-10 font-serif">Book A Table</h2>
+                        <div class="flex flex-col h-[450px] lg:flex-row gap-10">
+                            <div class="w-full h-full lg:w-1/2">
+                                <form class="space-y-6 flex justify-between flex-col h-full">
+                                    <input type="text" placeholder="Your Name" class="w-full px-4 py-4 border border-gray-300 rounded-md focus:outline-none focus:border-yellow-500 text-gray-700 shadow-sm">
+                                    <input type="text" placeholder="Phone Number" class="w-full px-4 py-4 border border-gray-300 rounded-md focus:outline-none focus:border-yellow-500 text-gray-700 shadow-sm">
+                                    <input type="email" placeholder="Your Email" class="w-full px-4 py-4 border border-gray-300 rounded-md focus:outline-none focus:border-yellow-500 text-gray-700 shadow-sm">
+                                    <select class="w-full px-4 py-4 border border-gray-300 rounded-md focus:outline-none focus:border-yellow-500 text-gray-700 shadow-sm bg-white appearance-none cursor-pointer">
+                                        <option value="">How many persons?</option>
+                                        <option value="2">2</option>
+                                        <option value="3">3</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+                                        <option value="6">6</option>
+                                    </select>
+                                    <input type="date" class="w-full px-4 py-4 border border-gray-300 rounded-md focus:outline-none focus:border-yellow-500 text-gray-700 shadow-sm uppercase">
+                                </form>
+                            </div>
+                            <div class="w-full lg:w-1/2 rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124212.88116897063!2d2.118462093695905!3d13.371868418332571!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11d0170febd4fb01%3A0x82f4b27e584aec05!2sCodeloccol!5e0!3m2!1sen!2sne!4v1767047567314!5m2!1sen!2sne" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        <div class="pt-20">
+                            <button type="submit" class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-3 px-12 rounded-full transition duration-300 uppercase tracking-wider">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-white justify-center flex flex-col items-center py-16">
+                    <h2 class="text-4xl font-['Dancing_Script'] font-bold text-center text-[#0d1013] mb-12">What Says Our Customers</h2>
+                    <div class="container flex flex-col-reverse items-center px-6 relative">
+
+                     
+                        <input id="Chevron-left" name="chevron" type="radio" checked class="hidden">
+                        <input id="Chevron-right" name="chevron" type="radio" class="hidden">
+
+                        <div class="flex justify-center gap-4 mt-12 z-10">
+                                <label for="Chevron-left"
+                                    class="w-10 h-10 bg-[#ffbe33] text-white rounded-full flex items-center justify-center cursor-pointer hover:bg-yellow-500">
+                                    <i class="fa-solid fa-chevron-left text-sm"></i>
+                                </label>
+
+                                <label for="Chevron-right"
+                                    class="w-10 h-10 bg-[#ffbe33] text-white rounded-full flex items-center justify-center cursor-pointer hover:bg-yellow-500">
+                                    <i class="fa-solid fa-chevron-right text-sm"></i>
+                                </label>
+                        </div>
+
+                        <!-- SLIDER -->
+                        <div class="overflow-hidden w-full max-w-5xl mx-auto mt-8">
+                            <div class="flex transition-transform duration-500 slider-track">
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 min-w-full">
+                                        <div class="space-y-6">
+                                            <div class="bg-[#222831] text-white p-8 rounded-lg relative
+                                                after:content-[''] after:absolute after:top-full after:left-10
+                                                after:border-8 after:border-transparent after:border-t-[#222831]">
+                                                <p class="text-sm leading-relaxed mb-4">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                                </p>
+                                                <h4 class="text-lg font-bold">Mike Hamell</h4>
+                                                <p class="text-xs text-gray-400">magna aliqua</p>
+                                            </div>
+                                            <div class="pl-6">
+                                                <div class="w-24 h-24 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                                <img src="./asset/client1.jpg" class="w-full h-full object-cover">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- CARD 2 -->
+                                        <div class="space-y-6">
+                                            <div class="bg-[#222831] text-white p-8 rounded-lg relative
+                                                after:content-[''] after:absolute after:top-full after:left-10
+                                                after:border-8 after:border-transparent after:border-t-[#222831]">
+                                                <p class="text-sm leading-relaxed mb-4">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                                </p>
+                                                <h4 class="text-lg font-bold">Moana Michell</h4>
+                                                <p class="text-xs text-gray-400">magna aliqua</p>
+                                            </div>
+                                            <div class="pl-6">
+                                                <div class="w-24 h-24 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                                <img src="./asset/client2.jpg" class="w-full h-full object-cover">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 min-w-full">
+                                        <div class="space-y-6">
+                                            <div class="bg-[#222831] text-white p-8 rounded-lg relative
+                                                after:content-[''] after:absolute after:top-full after:left-10
+                                                after:border-8 after:border-transparent after:border-t-[#222831]">
+                                                <p class="text-sm leading-relaxed mb-4">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                                </p>
+                                                <h4 class="text-lg font-bold">Mike Hamell</h4>
+                                                <p class="text-xs text-gray-400">magna aliqua</p>
+                                            </div>
+                                            <div class="pl-6">
+                                                <div class="w-24 h-24 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                                <img src="./asset/client2.jpg" class="w-full h-full object-cover">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- CARD 2 -->
+                                        <div class="space-y-6">
+                                            <div class="bg-[#222831] text-white p-8 rounded-lg relative
+                                                after:content-[''] after:absolute after:top-full after:left-10
+                                                after:border-8 after:border-transparent after:border-t-[#222831]">
+                                                <p class="text-sm leading-relaxed mb-4">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                                </p>
+                                                <h4 class="text-lg font-bold">Moana Michell</h4>
+                                                <p class="text-xs text-gray-400">magna aliqua</p>
+                                            </div>
+                                            <div class="pl-6">
+                                                <div class="w-24 h-24 rounded-full border-4 border-[#ffbe33] overflow-hidden">
+                                                <img src="./asset/client1.jpg" class="w-full h-full object-cover">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    </div>
+                        </div>
+                    </div>
+
+
+                </section>
+            </section>
+        </div>
+
+        <footer class="bg-[#222831] flex justify-center text-white pt-16 pb-8">
+            <div class="container flex flex-col items-center justify-between px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center mb-12">
+                    <div class="space-y-4">
+                        <h3 class="font-['Dancing_Script'] text-3xl mb-6">Contact Us</h3>
+                        <div class="flex flex-col items-center space-y-3 text-gray-300">
+                            <a href="#" class="flex items-center gap-2 hover:text-[#ffbe33] transition">
+                                <i class="fa-solid fa-location-dot"></i> Location
+                            </a>
+                            <a href="tel:+22785822480" class="flex items-center gap-2 hover:text-[#ffbe33] transition">
+                                <i class="fa-solid fa-phone"></i> Call +227 85822480
+                            </a>
+                            <a href="mailto:demo@gmail.com" class="flex items-center gap-2 hover:text-[#ffbe33] transition">
+                                <i class="fa-solid fa-envelope"></i> demo@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <a href="#" class="font-['Dancing_Script'] text-4xl font-bold">Feane</a>
+                        <p class="text-gray-400 text-sm leading-relaxed max-w-sm mx-auto">
+                            Necessary, making this the first true generator on the Internet.
+                        </p>
+                        <div class="flex justify-center space-x-3">
+                            <a href="#" class="w-8 h-8 bg-white text-[#222831] rounded-full flex items-center justify-center hover:bg-[#ffbe33] hover:text-white transition">
+                                <i class="fa-brands fa-facebook-f text-sm"></i>
+                            </a>
+                            <a href="#" class="w-8 h-8 bg-white text-[#222831] rounded-full flex items-center justify-center hover:bg-[#ffbe33] hover:text-white transition">
+                                <i class="fa-brands fa-twitter text-sm"></i>
+                            </a>
+                            <a href="#" class="w-8 h-8 bg-white text-[#222831] rounded-full flex items-center justify-center hover:bg-[#ffbe33] hover:text-white transition">
+                                <i class="fa-brands fa-linkedin-in text-sm"></i>
+                            </a>
+                            <a href="#" class="w-8 h-8 bg-white text-[#222831] rounded-full flex items-center justify-center hover:bg-[#ffbe33] hover:text-white transition">
+                                <i class="fa-brands fa-instagram text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <h3 class="font-['Dancing_Script'] text-3xl mb-6">Opening Hours</h3>
+                        <div class="text-gray-300 space-y-2">
+                            <p>Everyday</p>
+                            <p>10.00 Am -10.00 Pm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-t border-gray-700 pt-8 text-center text-gray-400 text-sm">
+                    <p>© 2025 All Rights Reserved By Free Html Templates</p>
+                    <p class="mt-2">© Distributed By Code Runner</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
