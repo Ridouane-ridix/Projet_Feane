@@ -1,5 +1,44 @@
 /* Styles extraits depuis index.html */
 
+.burger-toggle {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(255, 190, 51, 0.12);
+  border: 1px solid rgba(255, 190, 51, 0.4);
+  transition: all 0.2s ease;
+}
+
+.burger-toggle span {
+  display: block;
+  width: 1.3rem;
+  height: 2px;
+  border-radius: 999px;
+  background: #fff;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.burger-toggle.is-open span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.burger-toggle.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-toggle.is-open span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+#mobile-menu {
+  transition: all 0.25s ease;
+}
+
 /* Indicateur du slider hero */
 #s1:checked ~ div label[for="s1"],
 #s2:checked ~ div label[for="s2"],
@@ -15,3 +54,335 @@
 #Chevron-right:checked ~ div .slider-track {
   transform: translateX(-100%);
 }
+
+/* Animation du défilement horizontal */
+@keyframes slideAutoplay {
+  0%,
+  28% {
+    transform: translateX(0%);
+  }
+  33%,
+  61% {
+    transform: translateX(-33.333%);
+  }
+  66%,
+  94% {
+    transform: translateX(-66.666%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* Animations de la barre active (Puces) */
+@keyframes dot1 {
+  0%,
+  28%,
+  100% {
+    width: 2rem;
+    background-color: #ffbe33;
+  }
+  33%,
+  94% {
+    width: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+@keyframes dot2 {
+  0%,
+  28%,
+  100% {
+    width: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+  33%,
+  61% {
+    width: 2rem;
+    background-color: #ffbe33;
+  }
+}
+
+@keyframes dot3 {
+  0%,
+  61%,
+  100% {
+    width: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+  66%,
+  94% {
+    width: 2rem;
+    background-color: #ffbe33;
+  }
+}
+
+
+
+
+@keyframes slideFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(900px); /* Le slide démarre un peu plus à droite */
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0); /* Il revient à sa place normale */
+  }
+}
+
+/* Applique l'animation dès qu'un slide devient actif */
+#slider-box input[name="slider"]:checked ~ div {
+  animation: slideFromRight 0.8s ease-in-out forwards;
+}
+
+
+
+
+      .mobile-menu-checkbox {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      /* Le header reste au-dessus du panneau pour que le logo et
+         le bouton toggle restent visibles au même emplacement. */
+      .site-header {
+        position: relative;
+        z-index: 200;
+      }
+
+      .site-header > nav {
+        position: relative;
+        z-index: 220 !important;
+      }
+
+      .burger-toggle {
+        width: 42px;
+        height: 42px;
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+        position: relative;
+        z-index: 230;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .burger-toggle span {
+        width: 24px;
+        height: 2px;
+        border-radius: 999px;
+        background: #ffffff;
+        display: block;
+        transform-origin: center;
+        transition:
+          transform 0.25s ease,
+          opacity 0.18s ease;
+      }
+
+      /* =========================================================
+         PANNEAU : VRAIMENT PLEIN ÉCRAN ET OPAQUE
+         ========================================================= */
+      .mobile-menu {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 10vh;
+        height: 10dvh;
+        min-height: 40vh;
+        background: transparent;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(0);
+        transition:
+          opacity 0.25s ease,
+          visibility 0.25s ease;
+        z-index: 150;
+        overflow: hidden;
+        isolation: isolate;
+        margin-top: 3rem;
+        margin-bottom: 2rem;
+      }
+
+      .mobile-menu-inner {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        min-height: 100%;
+        padding: 0 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        
+      }
+
+      /* Le groupe navigation + actions est centré dans la hauteur.
+         On utilise une position absolue pour que le centre reste
+         stable quelle que soit la hauteur de l'écran. */
+      .mobile-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        flex: 0 0 auto;
+        margin: 0;
+        transform: translateY(-34px);
+      }
+
+      .mobile-nav a {
+        color: rgba(255, 255, 255, 0.82);
+        text-decoration: none;
+        text-transform: uppercase;
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        line-height: 1.2;
+        font-weight: 600;
+        letter-spacing: 0;
+        transition:
+          color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .mobile-nav a:hover,
+      .mobile-nav a:focus-visible {
+        color: #ffbe33;
+        transform: translateY(-1px);
+      }
+
+      .mobile-nav a.active {
+        color: #ffbe33;
+      }
+
+      .mobile-actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 22px;
+        width: 100%;
+        flex: 0 0 auto;
+        margin-top: 36px;
+        transform: translateY(-34px);
+      }
+
+      .mobile-actions > a:not(.mobile-order) {
+        width: 28px;
+        height: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(255, 255, 255, 0.9);
+        text-decoration: none;
+        font-size: 17px;
+      }
+
+      .mobile-order {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 205px;
+        height: 56px;
+        padding: 0 30px;
+        border-radius: 999px;
+        background: #ffbe33;
+        color: #ffffff;
+        text-decoration: none;
+        font-family: "Open Sans", sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        box-sizing: border-box;
+      }
+
+      .mobile-order:hover,
+      .mobile-order:focus-visible {
+        background: #eaaa19;
+      }
+
+      /* =========================================================
+         MENU OUVERT
+         ========================================================= */
+      body:has(#mobile-menu-toggle:checked) {
+        overflow: hidden;
+      }
+
+      /* Le même bouton reste exactement à la même place et devient X. */
+      #mobile-menu-toggle:checked ~ nav .burger-toggle span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      #mobile-menu-toggle:checked ~ nav .burger-toggle span:nth-child(2) {
+        opacity: 0;
+      }
+
+      #mobile-menu-toggle:checked ~ nav .burger-toggle span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+
+      #mobile-menu-toggle:checked ~ .mobile-menu {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+        @media (min-width: 769px) {
+        .mobile-menu-checkbox,
+        .mobile-menu,
+        .burger-toggle {
+          display: none !important;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .site-header {
+          padding-left: 18px !important;
+          padding-right: 18px !important;
+          padding-top: 22px !important;
+        }
+
+        .site-header > nav {
+          min-height: 44px;
+        }
+
+        .site-header > nav > a {
+          position: relative;
+          z-index: 230;
+        }
+
+        /* Les éléments restent à leur place pendant l'ouverture. */
+        .mobile-menu-inner {
+          padding-left: 24px;
+          padding-right: 24px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .mobile-nav {
+          gap: 26px;
+          transform: translateY(-28px);
+        }
+
+        .mobile-nav a {
+          font-size: 15px;
+        }
+
+        .mobile-actions {
+          gap: 15px;
+          margin-top: 32px;
+          transform: translateY(-28px);
+        }
+
+        .mobile-order {
+          min-width: 190px;
+          height: 52px;
+        }
+      }
